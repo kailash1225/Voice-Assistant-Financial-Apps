@@ -1,0 +1,7 @@
+{
+  "name": "FinVoice Secure Assistant",
+  "description": "A production-grade voice-based financial assistant with biometric enrollment, behavioral prediction, and multi-layer fraud prevention.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
